@@ -1,19 +1,19 @@
 {
   "name": "books",
   "type": "module",
-  "packageManager": "yarn@4.12.0",
+  "packageManager": "yarn@4.19.0",
   "license": "MIT",
   "scripts": {
     "build:test": "esbuild app/javascript/books/*.* --bundle --sourcemap --format=esm --outdir=test/dummy/app/assets/builds/books --public-path=/assets"
   },
   "devDependencies": {
-    "esbuild": "^0.27.2",
-    "playwright": "^1.57.0"
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.2"
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
-    "@hotwired/turbo-rails": "^8.0.20",
-    "@rolemodel/turbo-confirm": "^2.2.0",
-    "chart.js": "^4.5.1"
+    "@hotwired/turbo-rails": "^8.0.23",
+    "@rolemodel/turbo-confirm": "^2.2.6",
+    "chart.js": "^4.6.2"
   }
 }
